@@ -21,7 +21,7 @@ const DEFAULT_PROFILE: BotProfile = {
   faq: "",
   tone: "chaleureux et professionnel",
   welcomeMessage: "Bonjour ! Comment puis-je vous aider ?",
-  color: "#4f46e5",
+  color: "#b0400f",
 };
 
 export function currentMonth(): string {

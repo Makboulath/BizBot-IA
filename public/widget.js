@@ -10,7 +10,7 @@
     .then(function (r) { return r.ok ? r.json() : null; })
     .then(function (bot) {
       if (!bot) return;
-      var color = bot.color || "#4f46e5";
+      var color = bot.color || "#b0400f";
 
       var frame = document.createElement("iframe");
       frame.src = origin + "/embed/" + encodeURIComponent(botId);
